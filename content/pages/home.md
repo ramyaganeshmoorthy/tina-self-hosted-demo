@@ -1,5 +1,5 @@
 ---
-header: Get Started
+header: 'Get '
 logo:
   url: /next.svg
   alt: NextJS
